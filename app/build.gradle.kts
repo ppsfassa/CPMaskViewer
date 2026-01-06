@@ -59,4 +59,6 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     implementation("androidx.documentfile:documentfile:1.0.1")
+    implementation("com.github.chrisbanes:PhotoView:2.3.0")
+    implementation("androidx.appcompat:appcompat:1.6.1")
 }
