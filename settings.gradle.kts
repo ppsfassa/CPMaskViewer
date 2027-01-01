@@ -22,4 +22,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "CPMaskViewer"
 include(":app")
-include(":OpenCV")

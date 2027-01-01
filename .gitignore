@@ -14,6 +14,6 @@
 .cxx
 local.properties
 
-# プロジェクトの除外パス
-/OpenCV/build/
-/OpenCV/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
